@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHAOS CONTRACTS</title>
+  <meta name="description" content="A real-time multiplayer party game of absurd scenarios and secret objectives.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="conn-banner" class="banner" hidden>Connection lost — reconnecting…</div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <section id="home" class="view">
+    <div class="home-card">
+      <h1 class="logo">CHAOS<br><span>CONTRACTS</span></h1>
+      <p class="tag">Absurd scenarios. Secret objectives. Zero trust.</p>
+      <label for="nick">Nickname</label>
+      <input id="nick" maxlength="16" placeholder="e.g. CaptainLlama" autocomplete="off">
+      <button id="create-btn" class="btn primary big">Create private room</button>
+      <div class="divider"><span>or join a friend</span></div>
+      <div class="row">
+        <input id="code" maxlength="5" placeholder="ROOM CODE" autocomplete="off" class="code-input">
+        <button id="join-btn" class="btn">Join</button>
+      </div>
+      <p class="hint">3–8 players · 3 rounds · each player gets a secret objective</p>
+    </div>
+  </section>
+
+  <section id="room" class="view" hidden>
+    <header class="topbar">
+      <div class="brand">CHAOS CONTRACTS</div>
+      <div class="room-code">Room <strong id="room-code"></strong></div>
+      <div id="round-label" class="pill"></div>
+      <div id="timer" class="timer"></div>
+      <div class="spacer"></div>
+      <div id="host-actions"></div>
+      <button id="leave-btn" class="btn ghost small">Leave</button>
+    </header>
+    <div class="layout">
+      <main id="main"></main>
+      <aside class="side">
+        <div class="panel">
+          <h3>Players</h3>
+          <ul id="players" class="players"></ul>
+        </div>
+        <div class="panel chat">
+          <h3>Chat</h3>
+          <div id="chat-log" class="chat-log"></div>
+          <form id="chat-form" class="row">
+            <input id="chat-input" maxlength="200" placeholder="Say something…" autocomplete="off">
+            <button class="btn small" type="submit">Send</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>
