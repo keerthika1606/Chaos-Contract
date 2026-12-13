@@ -1,5 +1,9 @@
 # 🎭 Chaos Contracts
 
+[🎮 Play Chaos Contracts](https://chaos-contract.onrender.com)
+
+**Ridiculous situations. Secret objectives. Questionable strategies.**
+
 **Ridiculous situations. Secret objectives. Questionable strategies.**
 
 What happens when a group of friends is given an absurd problem, a secret mission, and one chance to convince everyone that their idea is brilliant?
