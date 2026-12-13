@@ -3,7 +3,7 @@ Want to jump straight into the chaos?
 [🎮 Play Chaos Contracts](https://chaos-contract.onrender.com)
 No installation required. Open the link, create a room, invite your friends, and play!
 
-**Ridiculous situations. Secret objectives. Questionable strategies.**
+
 
 **Ridiculous situations. Secret objectives. Questionable strategies.**
 
